@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "001",
+      "date": "2026-11-27",
+      "title": "Project foundation and research direction",
+      "phase": "Phase 0 — Foundation",
+      "summary": "The initial objective is to repurpose a Samsung Galaxy S20 FE 5G as an offline-first personal AI companion, with portable knowledge, modular capabilities and optional hybrid computing.",
+      "decisions": [
+        "Use the existing smartphone and microSD card before purchasing additional hardware.",
+        "Investigate efficient learning, hierarchical memory, selective retrieval and resource-aware task routing.",
+        "Keep identity and personal knowledge portable across hardware and inference engines.",
+        "Measure quality, RAM, latency, energy, storage and cost against reproducible baselines.",
+        "Keep private owner data separate from public documentation."
+      ],
+      "progress": "The visual identity, product illustration and shared website banners were selected. The private GitHub repository and directory structure were created, and shared HTML/CSS templates were committed. The landing page was prepared and revised after desktop and mobile review. The Google Drive documentation library and two native Google Docs were created.",
+      "validation": "No device or AI implementation benchmarks have been performed. Final website publication has not been independently verified.",
+      "next": "Assess the hardware and establish bilingual baseline prompts before selecting local models.",
+      "documents": [
+        {
+          "title": "001 — Detailed development record",
+          "description": "Development activities, decisions and next steps"
+        },
+        {
+          "title": "R001 — Project foundation and research reference",
+          "description": "Architecture, learning, optimization and research roadmap"
+        }
+      ]
+    }
+  ]
+}
